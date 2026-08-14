@@ -1,0 +1,883 @@
+/* ============================================================
+   MYSTERY JOURNEY — HORROR
+   Landing Page
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap');
+
+
+/* ============================================================
+   RESET
+   ============================================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #050505;
+    color: #eeeeee;
+    font-family: "Inter", sans-serif;
+    overflow-x: hidden;
+}
+
+button,
+a {
+    font-family: inherit;
+}
+
+
+/* ============================================================
+   INTRO
+   ============================================================ */
+
+.intro {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #020202;
+
+    animation: introFade 2.8s ease forwards;
+    pointer-events: none;
+}
+
+.intro-content {
+    text-align: center;
+    animation: introZoom 2.5s ease forwards;
+}
+
+.intro-small {
+    margin-bottom: 18px;
+
+    color: #777;
+    font-size: 11px;
+    letter-spacing: 6px;
+}
+
+.intro h1 {
+    font-family: "Cinzel", serif;
+    font-size: clamp(35px, 8vw, 90px);
+    letter-spacing: 8px;
+    font-weight: 800;
+}
+
+.intro-subtitle {
+    margin-top: 8px;
+
+    font-family: "Cinzel", serif;
+    color: #8d8d8d;
+
+    font-size: 18px;
+    letter-spacing: 14px;
+}
+
+
+@keyframes introZoom {
+    from {
+        opacity: 0;
+        transform: scale(1.08);
+    }
+
+    35% {
+        opacity: 1;
+    }
+
+    to {
+        opacity: 0;
+        transform: scale(1);
+    }
+}
+
+@keyframes introFade {
+    0%,
+    65% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+        visibility: hidden;
+    }
+}
+
+
+/* ============================================================
+   HEADER
+   ============================================================ */
+
+.header {
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 90px;
+
+    z-index: 100;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 6vw;
+
+    background: linear-gradient(
+        to bottom,
+        rgba(0, 0, 0, .75),
+        transparent
+    );
+}
+
+.logo {
+    display: flex;
+    flex-direction: column;
+
+    font-family: "Cinzel", serif;
+    line-height: .85;
+}
+
+.logo span {
+    font-size: 13px;
+    letter-spacing: 5px;
+    color: #aaa;
+}
+
+.logo strong {
+    font-size: 22px;
+    letter-spacing: 4px;
+}
+
+.music-button {
+    padding: 10px 17px;
+
+    color: #ccc;
+    background: rgba(255, 255, 255, .04);
+
+    border: 1px solid rgba(255, 255, 255, .15);
+    border-radius: 2px;
+
+    font-size: 10px;
+    letter-spacing: 2px;
+
+    cursor: pointer;
+
+    transition: .3s ease;
+}
+
+.music-button:hover {
+    background: rgba(255, 255, 255, .1);
+    border-color: rgba(255, 255, 255, .35);
+}
+
+
+/* ============================================================
+   HERO
+   ============================================================ */
+
+.hero {
+    position: relative;
+
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at center,
+            #202020 0%,
+            #0a0a0a 42%,
+            #020202 100%
+        );
+}
+
+.hero::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background:
+        repeating-linear-gradient(
+            90deg,
+            transparent 0,
+            transparent 3px,
+            rgba(255,255,255,.012) 4px
+        );
+
+    opacity: .35;
+}
+
+.hero::after {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background:
+        radial-gradient(
+            ellipse at center,
+            transparent 20%,
+            rgba(0,0,0,.9) 100%
+        );
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+
+    background:
+        linear-gradient(
+            to bottom,
+            rgba(0,0,0,.45),
+            transparent 35%,
+            rgba(0,0,0,.95)
+        );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 5;
+
+    text-align: center;
+
+    padding: 100px 20px 40px;
+
+    animation: heroAppear 2s ease .4s both;
+}
+
+@keyframes heroAppear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-label {
+    margin-bottom: 22px;
+
+    color: #777;
+
+    font-size: 11px;
+    letter-spacing: 7px;
+}
+
+.hero h1 {
+    font-family: "Cinzel", serif;
+
+    font-size: clamp(55px, 11vw, 150px);
+    line-height: .8;
+
+    letter-spacing: 8px;
+
+    font-weight: 800;
+
+    text-shadow:
+        0 0 30px rgba(255,255,255,.08);
+}
+
+.hero h1 span {
+    color: #777;
+}
+
+.hero-line {
+    width: 80px;
+    height: 1px;
+
+    margin: 38px auto 25px;
+
+    background: #777;
+}
+
+.hero-description {
+    color: #999;
+
+    font-size: 14px;
+    line-height: 1.8;
+
+    font-weight: 300;
+}
+
+.discover-button {
+    margin-top: 35px;
+
+    padding: 15px 30px;
+
+    color: #eee;
+    background: transparent;
+
+    border: 1px solid #555;
+
+    font-size: 10px;
+    letter-spacing: 3px;
+
+    cursor: pointer;
+
+    transition: .35s ease;
+}
+
+.discover-button:hover {
+    background: #eee;
+    color: #050505;
+
+    border-color: #eee;
+
+    transform: translateY(-3px);
+}
+
+
+/* ============================================================
+   GAMES SECTION
+   ============================================================ */
+
+.games-section {
+    position: relative;
+
+    padding: 130px 6vw;
+
+    background:
+        linear-gradient(
+            to bottom,
+            #030303,
+            #090909
+        );
+}
+
+.section-header {
+    max-width: 800px;
+
+    margin: 0 auto 70px;
+
+    text-align: center;
+}
+
+.section-label {
+    color: #666;
+
+    font-size: 10px;
+    letter-spacing: 5px;
+
+    margin-bottom: 20px;
+}
+
+.section-header h2 {
+    font-family: "Cinzel", serif;
+
+    font-size: clamp(35px, 6vw, 70px);
+
+    letter-spacing: 5px;
+}
+
+.section-header h2 span {
+    color: #777;
+}
+
+.section-description {
+    margin-top: 20px;
+
+    color: #777;
+
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* ============================================================
+   GAME CARDS
+   ============================================================ */
+
+.games-container {
+    max-width: 1400px;
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+.game-card {
+    position: relative;
+
+    min-height: 560px;
+
+    overflow: hidden;
+
+    display: flex;
+    align-items: flex-end;
+
+    border: 1px solid rgba(255,255,255,.1);
+
+    background:
+        radial-gradient(
+            circle at 50% 30%,
+            #292929,
+            #090909 65%
+        );
+
+    transition:
+        transform .45s ease,
+        border-color .45s ease,
+        box-shadow .45s ease;
+}
+
+.game-card::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background:
+        linear-gradient(
+            to top,
+            rgba(0,0,0,.98),
+            rgba(0,0,0,.35) 60%,
+            rgba(0,0,0,.2)
+        );
+
+    z-index: 1;
+}
+
+.game-card::after {
+    content: "";
+
+    position: absolute;
+
+    width: 250px;
+    height: 250px;
+
+    top: -100px;
+    right: -100px;
+
+    border-radius: 50%;
+
+    background: rgba(255,255,255,.035);
+
+    filter: blur(40px);
+}
+
+.game-card:hover {
+    transform: translateY(-10px);
+
+    border-color: rgba(255,255,255,.3);
+
+    box-shadow:
+        0 25px 70px rgba(0,0,0,.7);
+}
+
+.game-number {
+    position: absolute;
+
+    top: 25px;
+    left: 28px;
+
+    z-index: 3;
+
+    font-family: "Cinzel", serif;
+
+    font-size: 45px;
+
+    color: rgba(255,255,255,.12);
+}
+
+.game-card-content {
+    position: relative;
+
+    z-index: 2;
+
+    width: 100%;
+
+    padding: 40px;
+}
+
+.game-status {
+    margin-bottom: 15px;
+
+    color: #aaa;
+
+    font-size: 9px;
+    letter-spacing: 4px;
+}
+
+.game-status::before {
+    content: "●";
+
+    margin-right: 8px;
+
+    font-size: 7px;
+}
+
+.game-card h3 {
+    font-family: "Cinzel", serif;
+
+    font-size: 27px;
+
+    letter-spacing: 3px;
+}
+
+.game-card h4 {
+    margin-top: 3px;
+
+    font-family: "Cinzel", serif;
+
+    font-size: 38px;
+
+    letter-spacing: 4px;
+
+    color: #777;
+}
+
+.game-subtitle {
+    margin-top: 5px;
+
+    color: #aaa;
+
+    font-size: 11px;
+
+    letter-spacing: 4px;
+}
+
+.game-divider {
+    width: 45px;
+    height: 1px;
+
+    margin: 22px 0;
+
+    background: #777;
+}
+
+.game-description {
+    min-height: 85px;
+
+    color: #888;
+
+    font-size: 13px;
+
+    line-height: 1.7;
+}
+
+.play-button {
+    display: inline-block;
+
+    margin-top: 25px;
+
+    padding: 13px 20px;
+
+    color: #eee;
+
+    border: 1px solid #555;
+
+    text-decoration: none;
+
+    font-size: 9px;
+    letter-spacing: 2px;
+
+    transition: .3s ease;
+}
+
+.play-button:hover {
+    background: #eee;
+    color: #050505;
+
+    border-color: #eee;
+}
+
+
+/* ============================================================
+   HORROR 3
+   ============================================================ */
+
+.game-three {
+    opacity: .7;
+}
+
+.game-three:hover {
+    transform: none;
+
+    border-color: rgba(255,255,255,.1);
+
+    box-shadow: none;
+}
+
+.game-three .game-number {
+    color: rgba(255,255,255,.06);
+}
+
+.lock-icon {
+    position: absolute;
+
+    top: 28px;
+    right: 28px;
+
+    z-index: 3;
+
+    font-size: 20px;
+
+    opacity: .45;
+}
+
+.coming-soon {
+    color: #666;
+}
+
+.disabled {
+    opacity: .45;
+
+    cursor: not-allowed;
+
+    pointer-events: none;
+}
+
+
+/* ============================================================
+   MYSTERY SECTION
+   ============================================================ */
+
+.mystery-section {
+    min-height: 65vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 100px 20px;
+
+    background:
+        radial-gradient(
+            ellipse at center,
+            #171717 0%,
+            #050505 65%
+        );
+}
+
+.mystery-small {
+    margin-bottom: 20px;
+
+    color: #555;
+
+    font-size: 10px;
+    letter-spacing: 6px;
+}
+
+.mystery-content h2 {
+    font-family: "Cinzel", serif;
+
+    font-size: clamp(35px, 7vw, 80px);
+
+    line-height: .95;
+
+    letter-spacing: 5px;
+}
+
+.mystery-content h2 span {
+    color: #777;
+}
+
+.mystery-line {
+    width: 60px;
+    height: 1px;
+
+    margin: 30px auto;
+
+    background: #555;
+}
+
+.mystery-content > p:last-child {
+    color: #666;
+
+    font-size: 13px;
+
+    letter-spacing: 2px;
+}
+
+
+/* ============================================================
+   FOOTER
+   ============================================================ */
+
+.footer {
+    padding: 55px 20px;
+
+    text-align: center;
+
+    background: #020202;
+
+    border-top: 1px solid rgba(255,255,255,.06);
+}
+
+.footer-logo {
+    font-family: "Cinzel", serif;
+
+    font-size: 18px;
+
+    letter-spacing: 5px;
+}
+
+.footer > p {
+    margin-top: 7px;
+
+    color: #555;
+
+    font-size: 9px;
+
+    letter-spacing: 5px;
+}
+
+.footer-line {
+    width: 35px;
+    height: 1px;
+
+    margin: 25px auto;
+
+    background: #333;
+}
+
+.footer .copyright {
+    color: #333;
+
+    font-size: 9px;
+
+    letter-spacing: 1px;
+}
+
+
+/* ============================================================
+   RESPONSIVE — TABLET
+   ============================================================ */
+
+@media (max-width: 1000px) {
+
+    .games-container {
+        grid-template-columns: 1fr;
+        max-width: 650px;
+    }
+
+    .game-card {
+        min-height: 500px;
+    }
+
+}
+
+
+/* ============================================================
+   RESPONSIVE — MOBILE
+   ============================================================ */
+
+@media (max-width: 600px) {
+
+    .header {
+        height: 75px;
+
+        padding: 0 20px;
+    }
+
+    .logo span {
+        font-size: 9px;
+        letter-spacing: 3px;
+    }
+
+    .logo strong {
+        font-size: 16px;
+    }
+
+    .music-button {
+        padding: 8px 11px;
+
+        font-size: 8px;
+    }
+
+    .hero-content {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .hero h1 {
+        font-size: clamp(45px, 15vw, 80px);
+
+        letter-spacing: 4px;
+    }
+
+    .hero-label {
+        font-size: 8px;
+
+        letter-spacing: 4px;
+    }
+
+    .hero-description {
+        font-size: 12px;
+    }
+
+    .games-section {
+        padding: 90px 18px;
+    }
+
+    .section-header h2 {
+        letter-spacing: 3px;
+    }
+
+    .game-card {
+        min-height: 520px;
+    }
+
+    .game-card-content {
+        padding: 28px;
+    }
+
+    .game-card h3 {
+        font-size: 22px;
+    }
+
+    .game-card h4 {
+        font-size: 31px;
+    }
+
+    .game-description {
+        font-size: 12px;
+    }
+
+    .mystery-section {
+        min-height: 55vh;
+    }
+
+}
+
+
+/* ============================================================
+   ACCESSIBILITY
+   ============================================================ */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+    }
+
+  }
