@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MYSTERY JOURNEY — HORROR</title>
+
+    <meta name="description" content="Découvrez l'univers MYSTERY JOURNEY HORROR. Jouez aux deux premiers chapitres et préparez-vous pour le troisième.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- =====================================================
+         MUSIQUE
+    ====================================================== -->
+
+    <audio id="backgroundMusic" loop preload="auto">
+        <source src="MYSTERY JOURNEY — THE UNKNOWN.mp3" type="audio/mpeg">
+    </audio>
+
+
+    <!-- =====================================================
+         INTRO
+    ====================================================== -->
+
+    <div id="intro" class="intro">
+        <div class="intro-content">
+            <p class="intro-small">UNE NOUVELLE HISTOIRE COMMENCE...</p>
+            <h1>MYSTERY JOURNEY</h1>
+            <p class="intro-subtitle">HORROR</p>
+        </div>
+    </div>
+
+
+    <!-- =====================================================
+         SITE PRINCIPAL
+    ====================================================== -->
+
+    <main id="mainContent">
+
+        <!-- HEADER -->
+
+        <header class="header">
+
+            <div class="logo">
+                <span>MYSTERY</span>
+                <strong>JOURNEY</strong>
+            </div>
+
+            <div class="header-right">
+                <button id="musicButton" class="music-button">
+                    🔇 MUSIQUE
+                </button>
+            </div>
+
+        </header>
+
+
+        <!-- HERO -->
+
+        <section class="hero">
+
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+
+                <p class="hero-label">
+                    UNE SAGA HORRIFIQUE
+                </p>
+
+                <h1>
+                    MYSTERY<br>
+                    <span>JOURNEY</span>
+                </h1>
+
+                <div class="hero-line"></div>
+
+                <p class="hero-description">
+                    Deux histoires ont déjà commencé.
+                    <br>
+                    Mais le mystère est loin d'être terminé.
+                </p>
+
+                <button
+                    class="discover-button"
+                    onclick="scrollToGames()">
+                    DÉCOUVRIR LA SAGA
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             JEUX
+        ================================================== -->
+
+        <section id="games" class="games-section">
+
+            <div class="section-header">
+
+                <p class="section-label">
+                    L'UNIVERS MYSTERY JOURNEY
+                </p>
+
+                <h2>
+                    LES <span>HISTOIRES</span>
+                </h2>
+
+                <p class="section-description">
+                    Entrez dans des histoires où chaque décision peut
+                    changer votre destin.
+                </p>
+
+            </div>
+
+
+            <div class="games-container">
+
+
+                <!-- =================================================
+                     JEU 1
+                ================================================== -->
+
+                <article class="game-card game-one">
+
+                    <div class="game-number">
+                        01
+                    </div>
+
+                    <div class="game-card-content">
+
+                        <p class="game-status">
+                            DISPONIBLE
+                        </p>
+
+                        <h3>
+                            MYSTERY JOURNEY
+                        </h3>
+
+                        <h4>
+                            HORROR
+                        </h4>
+
+                        <div class="game-divider"></div>
+
+                        <p class="game-description">
+                            La pluie tombe sur une route déserte.
+                            Une voiture abandonnée.
+                            Une nuit qui ne devait pourtant
+                            rien avoir d'ordinaire.
+                        </p>
+
+                        <a
+                            href="https://rozuya.github.io/Mystery-Journey-Horror/"
+                            class="play-button"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            ▶ JOUER
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- =================================================
+                     JEU 2
+                ================================================== -->
+
+                <article class="game-card game-two">
+
+                    <div class="game-number">
+                        02
+                    </div>
+
+                    <div class="game-card-content">
+
+                        <p class="game-status">
+                            DISPONIBLE
+                        </p>
+
+                        <h3>
+                            MYSTERY JOURNEY
+                        </h3>
+
+                        <h4>
+                            HORROR 2
+                        </h4>
+
+                        <p class="game-subtitle">
+                            THE LAST CALL
+                        </p>
+
+                        <div class="game-divider"></div>
+
+                        <p class="game-description">
+                            Un nouvel appel.
+                            Un nouveau mystère.
+                            Et cette fois, impossible de savoir
+                            qui se trouve réellement au bout du fil.
+                        </p>
+
+                        <a
+                            href="https://rozuya.github.io/-MYSTERY-JOURNEY-HORROR-2/"
+                            class="play-button"
+                            target="_blank"
+                            rel="noopener noreferrer">
+                            ▶ JOUER
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <!-- =================================================
+                     JEU 3
+                ================================================== -->
+
+                <article class="game-card game-three locked">
+
+                    <div class="game-number">
+                        03
+                    </div>
+
+                    <div class="lock-icon">
+                        🔒
+                    </div>
+
+                    <div class="game-card-content">
+
+                        <p class="game-status coming-soon">
+                            PROCHAINEMENT
+                        </p>
+
+                        <h3>
+                            MYSTERY JOURNEY
+                        </h3>
+
+                        <h4>
+                            HORROR 3
+                        </h4>
+
+                        <div class="game-divider"></div>
+
+                        <p class="game-description">
+                            L'histoire n'est pas terminée.
+                            Quelque chose se prépare dans l'ombre...
+                        </p>
+
+                        <button
+                            class="play-button disabled"
+                            disabled>
+                            🔒 BIENTÔT DISPONIBLE
+                        </button>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             PHRASE FINALE
+        ================================================== -->
+
+        <section class="mystery-section">
+
+            <div class="mystery-content">
+
+                <p class="mystery-small">
+                    MAIS LA QUESTION RESTE...
+                </p>
+
+                <h2>
+                    QUI SERA<br>
+                    <span>LE PROCHAIN ?</span>
+                </h2>
+
+                <div class="mystery-line"></div>
+
+                <p>
+                    La prochaine histoire approche.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             FOOTER
+        ================================================== -->
+
+        <footer class="footer">
+
+            <div class="footer-logo">
+                MYSTERY JOURNEY
+            </div>
+
+            <p>
+                HORROR
+            </p>
+
+            <div class="footer-line"></div>
+
+            <p class="copyright">
+                © 2026 MYSTERY JOURNEY — Tous droits réservés.
+            </p>
+
+        </footer>
+
+    </main>
+
+
+    <!-- =====================================================
+         SCRIPT
+    ====================================================== -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
